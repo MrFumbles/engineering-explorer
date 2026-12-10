@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering Explorer</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="profiles.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#directory">Skip to the directory</a>
+<header class="mast"><div class="wrap mast-inner"><span>Dubbo School of Distance Education</span><span>Stage 4 Innovation</span></div></header>
+<main>
+<section class="hero" aria-labelledby="title">
+  <div class="wrap hero-inner">
+    <div><h1 id="title">Engineering<br>Explorer</h1>
+    <p>Explore the people and projects behind bridges, machines, computers and more.</p></div>
+    <div class="hero-art" aria-hidden="true"><span class="deck"></span><span class="arch"></span><span class="pier left"></span><span class="pier right"></span></div>
+  </div>
+</section>
+<div class="wrap directory" id="directory">
+<h2>Find an engineer</h2>
+<form id="filters" aria-label="Filter engineers">
+  <label class="search">Name<input type="search" id="search" placeholder="Search by name"></label>
+  <label>Time period<select id="period"><option value="">All periods</option></select></label>
+  <label>Gender<select id="gender"><option value="">All genders</option></select></label>
+  <label>Engineering field<select id="field"><option value="">All fields</option></select></label>
+  <label>Sort by<select id="sort"><option value="name">Name A–Z</option><option value="early">Earliest first</option><option value="late">Latest first</option></select></label>
+  <button type="reset" class="clear">Clear filters</button>
+</form>
+<div class="results-head"><p id="count" role="status"></p><a href="#case-studies">First Nations case studies ↓</a></div>
+<div id="people" class="cards"></div>
+<noscript><p>Enable JavaScript to browse the directory.</p></noscript>
+<section class="case-section" id="case-studies"><h2>First Nations engineering</h2><p>Explore two examples of engineering led by Aboriginal and Torres Strait Islander communities.</p><div id="cases" class="cards"></div></section>
+</div>
+</main>
+<dialog id="profile" aria-labelledby="profile-title">
+  <div class="dialog-bar"><button id="close" type="button" autofocus aria-label="Close profile">Close ✕</button></div>
+  <article id="profile-content"></article>
+</dialog>
+<footer><div class="wrap">Engineering Explorer · Stage 4 Innovation</div></footer>
+</body>
+</html>
