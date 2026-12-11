@@ -112,7 +112,7 @@ function openProfile(entry, button) {
   creditLink.href = entry.image ? entry.image.source : "https://creativecommons.org/licenses/by/4.0/";
   creditLink.target = "_blank";
   creditLink.rel = "noopener";
-  caption.append(creditLink);
+  caption.append(entry.image && !entry.image.source ? credit : creditLink);
   figure.append(picture, caption);
   const sources = element("ul");
   for (const source of entry.sources) {
